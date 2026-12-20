@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T06:06:53.746816+00:00",
+  "last_updated": "2026-12-20T18:08:38.271848+00:00",
   "stats": {
     "last_7_days": {
       "days": 7,
@@ -22,7 +22,7 @@
     {
       "date": "2026-12-20",
       "orchestrator_ran": true,
-      "orchestrator_status": "pending",
+      "orchestrator_status": "queued",
       "orchestrator_url": "https://github.com/YeonwooSung/rl/actions/runs/50588959215",
       "orchestrator_run_id": 50588959215,
       "workflows": {
