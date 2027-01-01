@@ -1,28 +1,28 @@
 {
-  "last_updated": "2027-01-01T06:03:53.713055+00:00",
+  "last_updated": "2027-01-01T18:08:32.782329+00:00",
   "stats": {
     "last_7_days": {
       "days": 7,
       "runs_with_data": 7,
       "total_workflow_runs": 93,
-      "total_success": 84,
-      "total_failure": 9,
-      "success_rate": 90.3
+      "total_success": 83,
+      "total_failure": 10,
+      "success_rate": 89.2
     },
     "last_30_days": {
       "days": 30,
       "runs_with_data": 30,
       "total_workflow_runs": 402,
-      "total_success": 360,
-      "total_failure": 42,
-      "success_rate": 89.6
+      "total_success": 359,
+      "total_failure": 43,
+      "success_rate": 89.3
     }
   },
   "history": [
     {
       "date": "2027-01-01",
       "orchestrator_ran": true,
-      "orchestrator_status": "pending",
+      "orchestrator_status": "queued",
       "orchestrator_url": "https://github.com/YeonwooSung/rl/actions/runs/53098014928",
       "orchestrator_run_id": 53098014928,
       "workflows": {
@@ -93,8 +93,8 @@
           "display_name": "Benchmarks"
         },
         "validate-test-partitioning.yml": {
-          "status": "success",
-          "conclusion": "success",
+          "status": "failure",
+          "conclusion": "failure",
           "url": "https://github.com/YeonwooSung/rl/actions/runs/53098014928/job/164424341984",
           "display_name": "Test Partitioning"
         },
@@ -131,11 +131,11 @@
       },
       "summary": {
         "total": 17,
-        "success": 12,
-        "failure": 0,
+        "success": 11,
+        "failure": 1,
         "skipped": 5,
         "other": 0,
-        "success_rate": 100.0
+        "success_rate": 91.7
       }
     },
     {
